@@ -1,26 +1,26 @@
 class CloptimaCli < Formula
   desc "Cloptima command line interface"
   homepage "https://cloptima.ai"
-  version "0.20.0"
+  version "0.21.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.20.0/cloptima-cli_0.20.0_darwin_arm64.tar.gz"
-      sha256 "b8c2b74a7898b62361859e5bfc4dc089fe7aec5ef5e837dff514e767bf2a3e6e"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_darwin_arm64.tar.gz"
+      sha256 "31d5d4b5d344cb9c127c0e0936ac84b1ab19fe26dc7a260bbfb33976a4a2f57b"
     else
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.20.0/cloptima-cli_0.20.0_darwin_amd64.tar.gz"
-      sha256 "38cc74d0577b1bc28d67b9a62a00db3ea870bfbb4be9946e5e49b26b6b114fb7"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_darwin_amd64.tar.gz"
+      sha256 "0022ed2f1c8b2eb3c1fd0d85dc8679e7607fc52f085c49d4dbed3f21d3e6fd17"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.20.0/cloptima-cli_0.20.0_linux_arm64.tar.gz"
-      sha256 "d3f0d405623a13d9f561d0d2c1b4ad6f3e59a57833c40d6784747b742bb11450"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_linux_arm64.tar.gz"
+      sha256 "99d10f6a2b5e1cf1f3e0fd22f4cd988adc445cdf42bda654e2f4f291ad6ae247"
     else
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.20.0/cloptima-cli_0.20.0_linux_amd64.tar.gz"
-      sha256 "ffed27aa1e6f0dbb61a071f19b8e5d217b169691d2d724d068376ab62b623bb5"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_linux_amd64.tar.gz"
+      sha256 "f198e86f3d849739bee895ba5d1e2ed7cdc1cd3bee2f3c35fd7d1f344d7d4434"
     end
   end
 
