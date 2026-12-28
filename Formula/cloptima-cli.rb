@@ -1,26 +1,26 @@
 class CloptimaCli < Formula
   desc "Cloptima command line interface"
   homepage "https://cloptima.ai"
-  version "0.21.0"
+  version "0.22.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_darwin_arm64.tar.gz"
-      sha256 "31d5d4b5d344cb9c127c0e0936ac84b1ab19fe26dc7a260bbfb33976a4a2f57b"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.22.0/cloptima-cli_0.22.0_darwin_arm64.tar.gz"
+      sha256 "0eca3beb041a2e77794614956d0eedca14b83afe36dbf7f176beb395cd30f6cb"
     else
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_darwin_amd64.tar.gz"
-      sha256 "0022ed2f1c8b2eb3c1fd0d85dc8679e7607fc52f085c49d4dbed3f21d3e6fd17"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.22.0/cloptima-cli_0.22.0_darwin_amd64.tar.gz"
+      sha256 "21e47df89e5a54b5ef36e8dfa5f8b82f4f83a9022f6a5a83709365a82f1b647c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_linux_arm64.tar.gz"
-      sha256 "99d10f6a2b5e1cf1f3e0fd22f4cd988adc445cdf42bda654e2f4f291ad6ae247"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.22.0/cloptima-cli_0.22.0_linux_arm64.tar.gz"
+      sha256 "3edb5c864e31048e457601cf73f3a2b3a9f7dcf0ff4123492d52ee191ab4bb49"
     else
-      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.21.0/cloptima-cli_0.21.0_linux_amd64.tar.gz"
-      sha256 "f198e86f3d849739bee895ba5d1e2ed7cdc1cd3bee2f3c35fd7d1f344d7d4434"
+      url "https://github.com/cloptima/cloptima-binaries/releases/download/cloptima-cli-v0.22.0/cloptima-cli_0.22.0_linux_amd64.tar.gz"
+      sha256 "d3dab3116c3e942f4268b7ca29ef335cd366920ff359976448036e714a4d0bba"
     end
   end
 
